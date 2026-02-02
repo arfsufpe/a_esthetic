@@ -1,0 +1,8 @@
+{
+  "name": "EstéticaPro Manager",
+  "description": "Sistema completo de gerenciamento para clínicas de estética com agendamento, prontuário, financeiro e IA integrada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
